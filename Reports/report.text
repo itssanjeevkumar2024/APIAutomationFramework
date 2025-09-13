@@ -1,0 +1,1584 @@
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "userEmail": "itssanjeev2012@yahoo.com",
+    "userPassword": "Moksh@123"
+}
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 17:51:05 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 364
+ETag: W/"16c-Ki/bTTVgfbZDdU7UHS1yQ4lDH54"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg1ODY1LCJleHAiOjE3ODkzNDM0NjV9.D5rV_hNeWQV3cECvfYyfw9YQv9v10012gz7qREboDtU",
+    "userId": "68ad5fc4f669d6cb0a9c5a5f",
+    "message": "Login Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/add-product
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	productName=qwerty
+				productAddedBy=68ad5fc4f669d6cb0a9c5a5f
+				productCategory=fashion
+				productSubCategory=shirts
+				productPrice=11500
+				productDescription=Originals
+				productFor=women
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg1ODY1LCJleHAiOjE3ODkzNDM0NjV9.D5rV_hNeWQV3cECvfYyfw9YQv9v10012gz7qREboDtU
+				Accept=*/*
+				Content-Type=multipart/form-data
+Cookies:		<none>
+Multiparts:		------------
+				Content-Disposition: form-data; name = productImage; filename = Laptop.png
+				Content-Type: application/octet-stream
+
+				.\Laptop.png
+Body:			<none>
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 17:51:07 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 79
+ETag: W/"4f-Awh9bTVaFV6LDmCafRYSpmVKum0"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "productId": "68c5af0bf669d6cb0aca0943",
+    "message": "Product Added Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/create-order
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg1ODY1LCJleHAiOjE3ODkzNDM0NjV9.D5rV_hNeWQV3cECvfYyfw9YQv9v10012gz7qREboDtU
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "orders": [
+        {
+            "country": "India",
+            "productOrderedId": "68c5af0bf669d6cb0aca0943"
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 17:51:08 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 123
+ETag: W/"7b-AskYBQrEY+y3E4CNempZRpRihNE"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "orders": [
+        "68c5af0cf669d6cb0aca094a"
+    ],
+    "productOrderId": [
+        "68c5af0bf669d6cb0aca0943"
+    ],
+    "message": "Order Placed Successfully"
+}
+Request method:	GET
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/get-orders-details?id=68c5af0cf669d6cb0aca094a
+Proxy:			<none>
+Request params:	<none>
+Query params:	id=68c5af0cf669d6cb0aca094a
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg1ODY1LCJleHAiOjE3ODkzNDM0NjV9.D5rV_hNeWQV3cECvfYyfw9YQv9v10012gz7qREboDtU
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 17:51:08 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 417
+ETag: W/"1a1-qlEDqqbMV03Ld+U1SqR/SokvU/E"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "data": {
+        "_id": "68c5af0cf669d6cb0aca094a",
+        "orderById": "68ad5fc4f669d6cb0a9c5a5f",
+        "orderBy": "itssanjeev2012@yahoo.com",
+        "productOrderedId": "68c5af0bf669d6cb0aca0943",
+        "productName": "qwerty",
+        "country": "India",
+        "productDescription": "Originals",
+        "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1757785867904.png",
+        "orderPrice": "11500",
+        "__v": 0
+    },
+    "message": "Orders fetched for customer Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/delete-product/68c5af0bf669d6cb0aca0943
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=68c5af0bf669d6cb0aca0943
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg1ODY1LCJleHAiOjE3ODkzNDM0NjV9.D5rV_hNeWQV3cECvfYyfw9YQv9v10012gz7qREboDtU
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 17:51:09 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 42
+ETag: W/"2a-2mOwR6FOFcYds+NaVy6wWIOyKCY"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Product Deleted Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/delete-order/68c5af0cf669d6cb0aca094a
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	orderID=68c5af0cf669d6cb0aca094a
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg1ODY1LCJleHAiOjE3ODkzNDM0NjV9.D5rV_hNeWQV3cECvfYyfw9YQv9v10012gz7qREboDtU
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 17:51:09 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 41
+ETag: W/"29-bffoZhIu2/PhrYGwacnOeGY9WaM"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Orders Deleted Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "userEmail": "itssanjeev2012@yahoo.com",
+    "userPassword": "Moksh@123"
+}
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 17:57:59 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 364
+ETag: W/"16c-MW03tWB7pe3AQ/EKlDR/K7CbKac"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2Mjc5LCJleHAiOjE3ODkzNDM4Nzl9.7q7b-TO8phgLpTDxrpWVgssBAIIwz9cyMiNNpNesENA",
+    "userId": "68ad5fc4f669d6cb0a9c5a5f",
+    "message": "Login Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/add-product
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	productName=qwerty
+				productAddedBy=68ad5fc4f669d6cb0a9c5a5f
+				productCategory=fashion
+				productSubCategory=shirts
+				productPrice=11500
+				productDescription=Originals
+				productFor=women
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2Mjc5LCJleHAiOjE3ODkzNDM4Nzl9.7q7b-TO8phgLpTDxrpWVgssBAIIwz9cyMiNNpNesENA
+				Accept=*/*
+				Content-Type=multipart/form-data
+Cookies:		<none>
+Multiparts:		------------
+				Content-Disposition: form-data; name = productImage; filename = Laptop.png
+				Content-Type: application/octet-stream
+
+				.\Laptop.png
+Body:			<none>
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 17:58:02 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 79
+ETag: W/"4f-ZFroNt1HMMyROadPOtVoXhwqT3U"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "productId": "68c5b0aaf669d6cb0aca0c31",
+    "message": "Product Added Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/create-order
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2Mjc5LCJleHAiOjE3ODkzNDM4Nzl9.7q7b-TO8phgLpTDxrpWVgssBAIIwz9cyMiNNpNesENA
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "orders": [
+        {
+            "country": "India",
+            "productOrderedId": "68c5b0aaf669d6cb0aca0c31"
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 17:58:02 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 123
+ETag: W/"7b-XtTSS569/oc11g5XJ/iJGqJ20HA"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "orders": [
+        "68c5b0aaf669d6cb0aca0c35"
+    ],
+    "productOrderId": [
+        "68c5b0aaf669d6cb0aca0c31"
+    ],
+    "message": "Order Placed Successfully"
+}
+Request method:	GET
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/get-orders-details?id=68c5b0aaf669d6cb0aca0c35
+Proxy:			<none>
+Request params:	<none>
+Query params:	id=68c5b0aaf669d6cb0aca0c35
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2Mjc5LCJleHAiOjE3ODkzNDM4Nzl9.7q7b-TO8phgLpTDxrpWVgssBAIIwz9cyMiNNpNesENA
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 17:58:03 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 417
+ETag: W/"1a1-T8jUIjtKmDljGP7Ptuz9bbSeb+c"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "data": {
+        "_id": "68c5b0aaf669d6cb0aca0c35",
+        "orderById": "68ad5fc4f669d6cb0a9c5a5f",
+        "orderBy": "itssanjeev2012@yahoo.com",
+        "productOrderedId": "68c5b0aaf669d6cb0aca0c31",
+        "productName": "qwerty",
+        "country": "India",
+        "productDescription": "Originals",
+        "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1757786282375.png",
+        "orderPrice": "11500",
+        "__v": 0
+    },
+    "message": "Orders fetched for customer Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/delete-product/68c5b0aaf669d6cb0aca0c31
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=68c5b0aaf669d6cb0aca0c31
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2Mjc5LCJleHAiOjE3ODkzNDM4Nzl9.7q7b-TO8phgLpTDxrpWVgssBAIIwz9cyMiNNpNesENA
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 17:58:03 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 42
+ETag: W/"2a-2mOwR6FOFcYds+NaVy6wWIOyKCY"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Product Deleted Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/delete-order/68c5b0aaf669d6cb0aca0c35
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	orderID=68c5b0aaf669d6cb0aca0c35
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2Mjc5LCJleHAiOjE3ODkzNDM4Nzl9.7q7b-TO8phgLpTDxrpWVgssBAIIwz9cyMiNNpNesENA
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 17:58:03 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 41
+ETag: W/"29-bffoZhIu2/PhrYGwacnOeGY9WaM"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Orders Deleted Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "userEmail": "itssanjeev2012@yahoo.com",
+    "userPassword": "Moksh@123"
+}
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:02:48 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 364
+ETag: W/"16c-+OU+o1wUXAKthMP7NmF1yuFCNCY"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2NTY4LCJleHAiOjE3ODkzNDQxNjh9.1lMx4jSnOKTpZI5Ke9z8eRtWz3piuxT97JQMhEBYabY",
+    "userId": "68ad5fc4f669d6cb0a9c5a5f",
+    "message": "Login Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/add-product
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	productName=qwerty
+				productAddedBy=68ad5fc4f669d6cb0a9c5a5f
+				productCategory=fashion
+				productSubCategory=shirts
+				productPrice=11500
+				productDescription=Originals
+				productFor=women
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2NTY4LCJleHAiOjE3ODkzNDQxNjh9.1lMx4jSnOKTpZI5Ke9z8eRtWz3piuxT97JQMhEBYabY
+				Accept=*/*
+				Content-Type=multipart/form-data
+Cookies:		<none>
+Multiparts:		------------
+				Content-Disposition: form-data; name = productImage; filename = Laptop.png
+				Content-Type: application/octet-stream
+
+				.\Laptop.png
+Body:			<none>
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 18:02:51 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 79
+ETag: W/"4f-PGeCJgesdeCyjodjVWeJo+wSNTs"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "productId": "68c5b1cbf669d6cb0aca0e81",
+    "message": "Product Added Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/create-order
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2NTY4LCJleHAiOjE3ODkzNDQxNjh9.1lMx4jSnOKTpZI5Ke9z8eRtWz3piuxT97JQMhEBYabY
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "orders": [
+        {
+            "country": "India",
+            "productOrderedId": "68c5b1cbf669d6cb0aca0e81"
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 18:02:51 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 123
+ETag: W/"7b-K3kyxPFKmdWAGh6RkbHNrKR3KyU"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "orders": [
+        "68c5b1cbf669d6cb0aca0e91"
+    ],
+    "productOrderId": [
+        "68c5b1cbf669d6cb0aca0e81"
+    ],
+    "message": "Order Placed Successfully"
+}
+Request method:	GET
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/get-orders-details?id=68c5b1cbf669d6cb0aca0e91
+Proxy:			<none>
+Request params:	<none>
+Query params:	id=68c5b1cbf669d6cb0aca0e91
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2NTY4LCJleHAiOjE3ODkzNDQxNjh9.1lMx4jSnOKTpZI5Ke9z8eRtWz3piuxT97JQMhEBYabY
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:02:51 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 417
+ETag: W/"1a1-FDUjKSnWNVOrG21P1bawYUvpuCc"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "data": {
+        "_id": "68c5b1cbf669d6cb0aca0e91",
+        "orderById": "68ad5fc4f669d6cb0a9c5a5f",
+        "orderBy": "itssanjeev2012@yahoo.com",
+        "productOrderedId": "68c5b1cbf669d6cb0aca0e81",
+        "productName": "qwerty",
+        "country": "India",
+        "productDescription": "Originals",
+        "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1757786571010.png",
+        "orderPrice": "11500",
+        "__v": 0
+    },
+    "message": "Orders fetched for customer Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/delete-product/68c5b1cbf669d6cb0aca0e81
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=68c5b1cbf669d6cb0aca0e81
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2NTY4LCJleHAiOjE3ODkzNDQxNjh9.1lMx4jSnOKTpZI5Ke9z8eRtWz3piuxT97JQMhEBYabY
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:02:52 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 42
+ETag: W/"2a-2mOwR6FOFcYds+NaVy6wWIOyKCY"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Product Deleted Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/delete-order/68c5b1cbf669d6cb0aca0e91
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	orderID=68c5b1cbf669d6cb0aca0e91
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg2NTY4LCJleHAiOjE3ODkzNDQxNjh9.1lMx4jSnOKTpZI5Ke9z8eRtWz3piuxT97JQMhEBYabY
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:02:52 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 41
+ETag: W/"29-bffoZhIu2/PhrYGwacnOeGY9WaM"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Orders Deleted Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "userEmail": "itssanjeev2012@yahoo.com",
+    "userPassword": "Moksh@123"
+}
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:12:33 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 364
+ETag: W/"16c-qgKE19S3Qt6VP2lFuot+gQxLVjU"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3MTUzLCJleHAiOjE3ODkzNDQ3NTN9._bDY_r1J8roB7oOuv5Rjwolp1B3CMm8mkct4DZOnLwk",
+    "userId": "68ad5fc4f669d6cb0a9c5a5f",
+    "message": "Login Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/add-product
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	productName=qwerty
+				productAddedBy=68ad5fc4f669d6cb0a9c5a5f
+				productCategory=fashion
+				productSubCategory=shirts
+				productPrice=11500
+				productDescription=Originals
+				productFor=women
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3MTUzLCJleHAiOjE3ODkzNDQ3NTN9._bDY_r1J8roB7oOuv5Rjwolp1B3CMm8mkct4DZOnLwk
+				Accept=*/*
+				Content-Type=multipart/form-data
+Cookies:		<none>
+Multiparts:		------------
+				Content-Disposition: form-data; name = productImage; filename = Laptop.png
+				Content-Type: application/octet-stream
+
+				.\Laptop.png
+Body:			<none>
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 18:12:36 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 79
+ETag: W/"4f-n9+eu5lKDwsoEI7/fJnRa0x0tuY"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "productId": "68c5b414f669d6cb0aca13f9",
+    "message": "Product Added Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/create-order
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3MTUzLCJleHAiOjE3ODkzNDQ3NTN9._bDY_r1J8roB7oOuv5Rjwolp1B3CMm8mkct4DZOnLwk
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "orders": [
+        {
+            "country": "India",
+            "productOrderedId": "68c5b414f669d6cb0aca13f9"
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 18:12:37 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 123
+ETag: W/"7b-2rtibpTqzYTnrNQZIY8nyx/TySo"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "orders": [
+        "68c5b415f669d6cb0aca13fd"
+    ],
+    "productOrderId": [
+        "68c5b414f669d6cb0aca13f9"
+    ],
+    "message": "Order Placed Successfully"
+}
+Request method:	GET
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/get-orders-details?id=68c5b415f669d6cb0aca13fd
+Proxy:			<none>
+Request params:	<none>
+Query params:	id=68c5b415f669d6cb0aca13fd
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3MTUzLCJleHAiOjE3ODkzNDQ3NTN9._bDY_r1J8roB7oOuv5Rjwolp1B3CMm8mkct4DZOnLwk
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:12:38 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 417
+ETag: W/"1a1-fqr/RLsQLaDyzrqoXyjUcNgMMkE"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "data": {
+        "_id": "68c5b415f669d6cb0aca13fd",
+        "orderById": "68ad5fc4f669d6cb0a9c5a5f",
+        "orderBy": "itssanjeev2012@yahoo.com",
+        "productOrderedId": "68c5b414f669d6cb0aca13f9",
+        "productName": "qwerty",
+        "country": "India",
+        "productDescription": "Originals",
+        "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1757787156651.png",
+        "orderPrice": "11500",
+        "__v": 0
+    },
+    "message": "Orders fetched for customer Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/delete-product/68c5b414f669d6cb0aca13f9
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=68c5b414f669d6cb0aca13f9
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3MTUzLCJleHAiOjE3ODkzNDQ3NTN9._bDY_r1J8roB7oOuv5Rjwolp1B3CMm8mkct4DZOnLwk
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:12:38 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 42
+ETag: W/"2a-2mOwR6FOFcYds+NaVy6wWIOyKCY"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Product Deleted Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/delete-order/68c5b415f669d6cb0aca13fd
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	orderID=68c5b415f669d6cb0aca13fd
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3MTUzLCJleHAiOjE3ODkzNDQ3NTN9._bDY_r1J8roB7oOuv5Rjwolp1B3CMm8mkct4DZOnLwk
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:12:39 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 41
+ETag: W/"29-bffoZhIu2/PhrYGwacnOeGY9WaM"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Orders Deleted Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "userEmail": "itssanjeev2012@yahoo.com",
+    "userPassword": "Moksh@123"
+}
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:19:00 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 364
+ETag: W/"16c-e9q5FgYt1EbuWbDPCr+wGZLHRTc"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NTQwLCJleHAiOjE3ODkzNDUxNDB9.8_JH5O2V0ja4yLUaF8lDROIMdeQJtLCeh5Z-0CxYJYs",
+    "userId": "68ad5fc4f669d6cb0a9c5a5f",
+    "message": "Login Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/add-product
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	productName=qwerty
+				productAddedBy=68ad5fc4f669d6cb0a9c5a5f
+				productCategory=fashion
+				productSubCategory=shirts
+				productPrice=11500
+				productDescription=Originals
+				productFor=women
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NTQwLCJleHAiOjE3ODkzNDUxNDB9.8_JH5O2V0ja4yLUaF8lDROIMdeQJtLCeh5Z-0CxYJYs
+				Accept=*/*
+				Content-Type=multipart/form-data
+Cookies:		<none>
+Multiparts:		------------
+				Content-Disposition: form-data; name = productImage; filename = Laptop.png
+				Content-Type: application/octet-stream
+
+				.\Laptop.png
+Body:			<none>
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 18:19:03 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 79
+ETag: W/"4f-sM/HaSZpDBkMKypELZBT0FwYQH0"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "productId": "68c5b597f669d6cb0aca16e3",
+    "message": "Product Added Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/create-order
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NTQwLCJleHAiOjE3ODkzNDUxNDB9.8_JH5O2V0ja4yLUaF8lDROIMdeQJtLCeh5Z-0CxYJYs
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "orders": [
+        {
+            "country": "India",
+            "productOrderedId": "68c5b597f669d6cb0aca16e3"
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 18:19:03 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 123
+ETag: W/"7b-DeK3+5j2US/nhDYQtoS5XimszYA"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "orders": [
+        "68c5b597f669d6cb0aca16e9"
+    ],
+    "productOrderId": [
+        "68c5b597f669d6cb0aca16e3"
+    ],
+    "message": "Order Placed Successfully"
+}
+Request method:	GET
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/get-orders-details?id=68c5b597f669d6cb0aca16e9
+Proxy:			<none>
+Request params:	<none>
+Query params:	id=68c5b597f669d6cb0aca16e9
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NTQwLCJleHAiOjE3ODkzNDUxNDB9.8_JH5O2V0ja4yLUaF8lDROIMdeQJtLCeh5Z-0CxYJYs
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:19:04 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 417
+ETag: W/"1a1-rwsDwZGiX0R/dS3FWFAuipbB7js"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "data": {
+        "_id": "68c5b597f669d6cb0aca16e9",
+        "orderById": "68ad5fc4f669d6cb0a9c5a5f",
+        "orderBy": "itssanjeev2012@yahoo.com",
+        "productOrderedId": "68c5b597f669d6cb0aca16e3",
+        "productName": "qwerty",
+        "country": "India",
+        "productDescription": "Originals",
+        "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1757787543092.png",
+        "orderPrice": "11500",
+        "__v": 0
+    },
+    "message": "Orders fetched for customer Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/delete-product/68c5b597f669d6cb0aca16e3
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=68c5b597f669d6cb0aca16e3
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NTQwLCJleHAiOjE3ODkzNDUxNDB9.8_JH5O2V0ja4yLUaF8lDROIMdeQJtLCeh5Z-0CxYJYs
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:19:04 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 42
+ETag: W/"2a-2mOwR6FOFcYds+NaVy6wWIOyKCY"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Product Deleted Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/delete-order/68c5b597f669d6cb0aca16e9
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	orderID=68c5b597f669d6cb0aca16e9
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NTQwLCJleHAiOjE3ODkzNDUxNDB9.8_JH5O2V0ja4yLUaF8lDROIMdeQJtLCeh5Z-0CxYJYs
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:19:05 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 41
+ETag: W/"29-bffoZhIu2/PhrYGwacnOeGY9WaM"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Orders Deleted Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "userEmail": "itssanjeev2012@yahoo.com",
+    "userPassword": "Moksh@123"
+}
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:22:03 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 364
+ETag: W/"16c-COe3nMaKORRUPK9dtz3KLGj4YO0"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NzIzLCJleHAiOjE3ODkzNDUzMjN9.igl4KaDRJAzBBIDxuKQWRLtHJQ5BaOl7FWGZaQodo_k",
+    "userId": "68ad5fc4f669d6cb0a9c5a5f",
+    "message": "Login Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/add-product
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	productName=qwerty
+				productAddedBy=68ad5fc4f669d6cb0a9c5a5f
+				productCategory=fashion
+				productSubCategory=shirts
+				productPrice=11500
+				productDescription=Originals
+				productFor=women
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NzIzLCJleHAiOjE3ODkzNDUzMjN9.igl4KaDRJAzBBIDxuKQWRLtHJQ5BaOl7FWGZaQodo_k
+				Accept=*/*
+				Content-Type=multipart/form-data
+Cookies:		<none>
+Multiparts:		------------
+				Content-Disposition: form-data; name = productImage; filename = Laptop.png
+				Content-Type: application/octet-stream
+
+				.\Laptop.png
+Body:			<none>
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 18:22:06 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 79
+ETag: W/"4f-Mb7MbtYZ4azezPOk1wncSp3fbXI"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "productId": "68c5b64ef669d6cb0aca17e0",
+    "message": "Product Added Successfully"
+}
+Request method:	POST
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/create-order
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NzIzLCJleHAiOjE3ODkzNDUzMjN9.igl4KaDRJAzBBIDxuKQWRLtHJQ5BaOl7FWGZaQodo_k
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "orders": [
+        {
+            "country": "India",
+            "productOrderedId": "68c5b64ef669d6cb0aca17e0"
+        }
+    ]
+}
+HTTP/1.1 201 Created
+Date: Sat, 13 Sep 2025 18:22:06 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 123
+ETag: W/"7b-E480kt/9TS/amM1sRRE++l2EGqE"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "orders": [
+        "68c5b64ef669d6cb0aca17e4"
+    ],
+    "productOrderId": [
+        "68c5b64ef669d6cb0aca17e0"
+    ],
+    "message": "Order Placed Successfully"
+}
+Request method:	GET
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/get-orders-details?id=68c5b64ef669d6cb0aca17e4
+Proxy:			<none>
+Request params:	<none>
+Query params:	id=68c5b64ef669d6cb0aca17e4
+Form params:	<none>
+Path params:	<none>
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NzIzLCJleHAiOjE3ODkzNDUzMjN9.igl4KaDRJAzBBIDxuKQWRLtHJQ5BaOl7FWGZaQodo_k
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:22:07 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 417
+ETag: W/"1a1-LOyy1GRYl/ayf4+7VJ/aeA+8ORo"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "data": {
+        "_id": "68c5b64ef669d6cb0aca17e4",
+        "orderById": "68ad5fc4f669d6cb0a9c5a5f",
+        "orderBy": "itssanjeev2012@yahoo.com",
+        "productOrderedId": "68c5b64ef669d6cb0aca17e0",
+        "productName": "qwerty",
+        "country": "India",
+        "productDescription": "Originals",
+        "productImage": "https://rahulshettyacademy.com/api/ecom/uploads/productImage_1757787726547.png",
+        "orderPrice": "11500",
+        "__v": 0
+    },
+    "message": "Orders fetched for customer Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/product/delete-product/68c5b64ef669d6cb0aca17e0
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	productId=68c5b64ef669d6cb0aca17e0
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NzIzLCJleHAiOjE3ODkzNDUzMjN9.igl4KaDRJAzBBIDxuKQWRLtHJQ5BaOl7FWGZaQodo_k
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:22:07 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 42
+ETag: W/"2a-2mOwR6FOFcYds+NaVy6wWIOyKCY"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Product Deleted Successfully"
+}
+Request method:	DELETE
+Request URI:	https://rahulshettyacademy.com/api/ecom/order/delete-order/68c5b64ef669d6cb0aca17e4
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	orderID=68c5b64ef669d6cb0aca17e4
+Headers:		Authorization=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGFkNWZjNGY2NjlkNmNiMGE5YzVhNWYiLCJ1c2VyRW1haWwiOiJpdHNzYW5qZWV2MjAxMkB5YWhvby5jb20iLCJ1c2VyTW9iaWxlIjo5MTc5NTgwNjk5LCJ1c2VyUm9sZSI6ImN1c3RvbWVyIiwiaWF0IjoxNzU3Nzg3NzIzLCJleHAiOjE3ODkzNDUzMjN9.igl4KaDRJAzBBIDxuKQWRLtHJQ5BaOl7FWGZaQodo_k
+				Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Sat, 13 Sep 2025 18:22:08 GMT
+Server: Apache/2.4.52 (Ubuntu)
+Content-Security-Policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+X-DNS-Prefetch-Control: off
+Expect-CT: max-age=0
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=15552000; includeSubDomains
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-XSS-Protection: 0
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 41
+ETag: W/"29-bffoZhIu2/PhrYGwacnOeGY9WaM"
+Vary: Accept-Encoding
+Keep-Alive: timeout=5, max=100
+Connection: Keep-Alive
+
+{
+    "message": "Orders Deleted Successfully"
+}
