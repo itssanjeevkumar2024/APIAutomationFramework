@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="cucumber.Options.TestRunner" time="12.186" tests="6" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="cucumber.Options.TestRunner" time="15.25" tests="6" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Users\HAPPY\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412\jre\bin"/>
-    <property name="sun.java.command" value="C:\Users\HAPPY\AppData\Local\Temp\surefire12309377042388182893\surefirebooter-20250913235152963_3.jar C:\Users\HAPPY\AppData\Local\Temp\surefire12309377042388182893 2025-09-13T23-51-52_504-jvmRun1 surefire-20250913235152963_1tmp surefire_0-20250913235152963_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\HAPPY\AppData\Local\Temp\surefire16168320643822626916\surefirebooter-20250914121051487_3.jar C:\Users\HAPPY\AppData\Local\Temp\surefire16168320643822626916 2025-09-14T12-10-50_908-jvmRun1 surefire-20250914121051487_1tmp surefire_0-20250914121051487_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\HAPPY\eclipse-workspace\EcomWebAPITesting\target\test-classes;C:\Users\HAPPY\eclipse-workspace\EcomWebAPITesting\target\classes;C:\Users\HAPPY\.m2\repository\io\cucumber\cucumber-java\7.16.1\cucumber-java-7.16.1.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\cucumber-core\7.16.1\cucumber-core-7.16.1.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\cucumber-gherkin\7.16.1\cucumber-gherkin-7.16.1.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.16.1\cucumber-gherkin-messages-7.16.1.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\datatable\7.16.1\datatable-7.16.1.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\cucumber-plugin\7.16.1\cucumber-plugin-7.16.1.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\docstring\7.16.1\docstring-7.16.1.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\html-formatter\21.3.0\html-formatter-21.3.0.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\junit-xml-formatter\0.3.0\junit-xml-formatter-0.3.0.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\HAPPY\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\HAPPY\.m2\repository\io\cucumber\cucumber-junit\7.16.1\cucumber-junit-7.16.1.jar;C:\Users\HAPPY\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\HAPPY\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\HAPPY\.m2\repository\io\rest-assured\rest-assured\5.4.0\rest-assured-5.4.0.jar;C:\Users\HAPPY\.m2\repository\org\apache\groovy\groovy\4.0.16\groovy-4.0.16.jar;C:\Users\HAPPY\.m2\repository\org\apache\groovy\groovy-xml\4.0.16\groovy-xml-4.0.16.jar;C:\Users\HAPPY\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\HAPPY\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\HAPPY\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\HAPPY\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\HAPPY\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\HAPPY\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\HAPPY\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\HAPPY\.m2\repository\io\rest-assured\json-path\5.4.0\json-path-5.4.0.jar;C:\Users\HAPPY\.m2\repository\org\apache\groovy\groovy-json\4.0.16\groovy-json-4.0.16.jar;C:\Users\HAPPY\.m2\repository\io\rest-assured\rest-assured-common\5.4.0\rest-assured-common-5.4.0.jar;C:\Users\HAPPY\.m2\repository\io\rest-assured\xml-path\5.4.0\xml-path-5.4.0.jar;C:\Users\HAPPY\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\HAPPY\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.0\jackson-databind-2.17.0.jar;C:\Users\HAPPY\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.0\jackson-annotations-2.17.0.jar;C:\Users\HAPPY\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.0\jackson-core-2.17.0.jar;C:\Users\HAPPY\.m2\repository\net\bytebuddy\byte-buddy\1.14.9\byte-buddy-1.14.9.jar;C:\Users\HAPPY\.m2\repository\org\codehaus\groovy\groovy\3.0.21\groovy-3.0.21.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\HAPPY\AppData\Local\Temp\surefire12309377042388182893\surefirebooter-20250913235152963_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\HAPPY\AppData\Local\Temp\surefire16168320643822626916\surefirebooter-20250914121051487_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.8+9-LTS"/>
@@ -60,10 +60,52 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="Validate Login functionality with UserName and Password" classname="Login with Credentialss" time="8.303"/>
-  <testcase name="Validate Create Product functionality for placing the Order" classname="Login with Credentialss" time="0.739"/>
-  <testcase name="Validate Create Order Functionality" classname="Login with Credentialss" time="0.374"/>
-  <testcase name="View the created Order" classname="Login with Credentialss" time="0.374"/>
-  <testcase name="Delete createdOrder" classname="Login with Credentialss" time="0.316"/>
-  <testcase name="Delete Order" classname="Login with Credentialss" time="0.334"/>
+  <testcase name="Validate Login functionality with UserName and Password" classname="Login with Credentialss" time="8.505">
+    <system-out><![CDATA[
+Scenario: Validate Login functionality with UserName and Password # src/test/java/feature/TestCases_EcomWebAPI.feature:2
+  Given LoginAPI Request payload                                  # stepDefination.StepDefination.login_api_request_payload()
+  When user calls "LoginAPI" with the "POST" http method request  # stepDefination.StepDefination.user_calls_with_the_http_method_request(java.lang.String,java.lang.String)
+  Then Validate "message" should be "Login Successfully"          # stepDefination.StepDefination.validate_should_be(java.lang.String,java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Validate Create Product functionality for placing the Order" classname="Login with Credentialss" time="1.249">
+    <system-out><![CDATA[
+Scenario: Validate Create Product functionality for placing the Order    # src/test/java/feature/TestCases_EcomWebAPI.feature:6
+  Given CreateProductAPI Request payload and AuthorizationToken          # stepDefination.StepDefination.create_product_api_request_payload()
+  When user calls "CreateProductAPI" with the "POST" http method request # stepDefination.StepDefination.user_calls_with_the_http_method_request(java.lang.String,java.lang.String)
+  Then Validate "message" should be "Product Added Successfully"         # stepDefination.StepDefination.validate_should_be(java.lang.String,java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Validate Create Order Functionality" classname="Login with Credentialss" time="0.823">
+    <system-out><![CDATA[
+Scenario: Validate Create Order Functionality                          # src/test/java/feature/TestCases_EcomWebAPI.feature:10
+  Given CreateOrderAPI Request payload and AuthorizationToken          # stepDefination.StepDefination.create_order_api_request_payload_and_authorization_token()
+  When user calls "CreateOrderAPI" with the "POST" http method request # stepDefination.StepDefination.user_calls_with_the_http_method_request(java.lang.String,java.lang.String)
+  Then Validate "message" should be "Order Placed Successfully"        # stepDefination.StepDefination.validate_should_be(java.lang.String,java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="View the created Order" classname="Login with Credentialss" time="1.443">
+    <system-out><![CDATA[
+Scenario: View the created Order                                               # src/test/java/feature/TestCases_EcomWebAPI.feature:14
+  Given ViewOrderAPI Request payload and AuthorizationToken                    # stepDefination.StepDefination.view_order_api_request_payload_and_authorization_token()
+  When user calls "ViewOrderAPI" with the "GET" http method request            # stepDefination.StepDefination.user_calls_with_the_http_method_request(java.lang.String,java.lang.String)
+  Then Validate "message" should be "Orders fetched for customer Successfully" # stepDefination.StepDefination.validate_should_be(java.lang.String,java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Delete createdOrder" classname="Login with Credentialss" time="0.996">
+    <system-out><![CDATA[
+Scenario: Delete createdOrder                                              # src/test/java/feature/TestCases_EcomWebAPI.feature:18
+  Given DeleteProductAPI AuthorizationToken and ProductID                  # stepDefination.StepDefination.delete_order_api_authorization_token_and_order_id()
+  When user calls "DeleteProductAPI" with the "DELETE" http method request # stepDefination.StepDefination.user_calls_with_the_http_method_request(java.lang.String,java.lang.String)
+  Then Validate "message" should be "Product Deleted Successfully"         # stepDefination.StepDefination.validate_should_be(java.lang.String,java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Delete Order" classname="Login with Credentialss" time="0.298">
+    <system-out><![CDATA[
+Scenario: Delete Order                                                   # src/test/java/feature/TestCases_EcomWebAPI.feature:22
+  Given DeleteOrderAPI AuthorizationToken and OrderID                    # stepDefination.StepDefination.delete_product_api_authorization_token_and_order_id()
+  When user calls "DeleteOrderAPI" with the "DELETE" http method request # stepDefination.StepDefination.user_calls_with_the_http_method_request(java.lang.String,java.lang.String)
+  Then Validate "message" should be "Orders Deleted Successfully"        # stepDefination.StepDefination.validate_should_be(java.lang.String,java.lang.String)
+]]></system-out>
+  </testcase>
 </testsuite>
